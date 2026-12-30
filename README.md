@@ -1,5 +1,9 @@
 <div align="center">
 
+<p>
+  <img src="docs/logo.png" width="128" height="128" alt="学风督察小程序 Logo" />
+</p>
+
 <h1>学风督察小程序 · Xuedu MiniProgram</h1>
 
 <p>

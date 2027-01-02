@@ -7,6 +7,10 @@
 <h1>学风督察小程序 · Xuedu MiniProgram</h1>
 
 <p>
+  <strong>简体中文</strong> &nbsp;|&nbsp; <a href="README_EN.md">English</a>
+</p>
+
+<p>
   <strong>西南大学计算机与信息科学学院 · 学风督察小组内部协作平台</strong>
 </p>
 
